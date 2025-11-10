@@ -1,0 +1,50 @@
+.fruit_bg {
+  background-color: #ffd569;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container_bg {
+  background-color: #ffff;
+  height: 90vh;
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.fruit_container {
+  display: flex;
+}
+
+.image_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.fruit_image {
+  height: 70vh;
+}
+
+button {
+  height: 50px;
+  width: 110px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+span {
+  color: #ffd569;
+}
